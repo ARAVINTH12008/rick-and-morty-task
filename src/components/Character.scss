@@ -1,0 +1,62 @@
+@use "../styles/variables.scss" as *;
+
+.character-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+  border-radius: $radius !important;
+  background-color: $card-bg !important;
+  transition: $transition;
+
+  &:hover {
+    transform: translateY(-6px);
+  }
+}
+
+.character-image {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.character-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  text-align: center;
+}
+
+.character-name {
+  font-weight: bold !important;
+  font-size: 15px !important;
+  margin-bottom: 1rem !important;
+  width: 230px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.status-chip {
+  align-self: center;
+
+  &.alive {
+    background-color: $success !important;
+    color: white !important;
+  }
+
+  &.dead {
+    background-color: $error !important;
+    color: white !important;
+  }
+
+  &.unknown {
+    background-color: $unknown !important;
+    color: white !important;
+  }
+}

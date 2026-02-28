@@ -1,0 +1,16 @@
+@use "../styles/variables.scss" as *;
+
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+
+  .MuiPaginationItem-root {
+    color: white !important;
+  }
+
+  .Mui-selected {
+    background-color: $primary !important;
+    color: white !important;
+  }
+}

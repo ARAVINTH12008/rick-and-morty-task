@@ -1,0 +1,33 @@
+@use "../styles/variables.scss" as *;
+
+.filters-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.custom-input {
+  width: 320px;
+
+  .MuiOutlinedInput-root {
+    color: white;
+
+    fieldset {
+      border-color: white !important;
+    }
+
+    &:hover fieldset {
+      border-color: $primary !important;
+    }
+  }
+
+  .MuiInputLabel-root {
+    color: white !important;
+  }
+
+  .MuiSelect-icon {
+    color: white !important;
+  }
+}
